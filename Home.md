@@ -2,3 +2,12 @@ Welcome to the OpenEDRclient wiki!
 
 ## Hey! Where are the Source-Codes?
 https://github.com/jymcheong/OpenEDR/wiki/6.-FAQ#where-are-the-host-agents-source-codes
+
+## How-to...
+
+### Detect Only Mode
+Prefix the client-side installation powershell command with `$detectOnly=1`:
+
+```
+$detectOnly=1; $SFTPCONFURL='http://<YOUR_IP_ADDRESS>:8081/sftpconf.zip'; Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/jymcheong/openedrClient/master/install.ps1'))
+```
