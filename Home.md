@@ -12,6 +12,8 @@ Prefix the client-side [installation Powershell command](https://github.com/jymc
 $detectOnly=1; $SFTPCONFURL='http://<YOUR_IP_ADDRESS>:8081/sftpconf.zip'; Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/jymcheong/openedrClient/master/install.ps1'))
 ```
 
+See https://github.com/jymcheong/OpenEDRclient/blob/38f3f464a725ef2326e65b7cdd1a7829bcbb770a/install.ps1#L125
+
 ### Allow Office-Macro
 Prefix the client-side [installation Powershell command](https://github.com/jymcheong/OpenEDR/wiki/0.-Installation) with `$allowMacro=1`:
 
