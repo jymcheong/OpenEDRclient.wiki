@@ -28,4 +28,4 @@ Earlier configuration keeps ALL; Word, Excel & PowerPoint. Let's say you only ne
 $keepExcelMacro=1; $SFTPCONFURL='http://<YOUR_IP_ADDRESS>:8081/sftpconf.zip'; Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/jymcheong/openedrClient/master/install.ps1'))
 ```
 
-See https://github.com/jymcheong/OpenEDRclient/blob/master/install.ps1#L130
+See https://github.com/jymcheong/OpenEDRclient/blob/master/install.ps1#L134
