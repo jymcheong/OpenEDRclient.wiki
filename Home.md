@@ -13,7 +13,7 @@ https://github.com/jymcheong/OpenEDR/wiki/6.-FAQ#where-are-the-host-agents-sourc
 
 ### Detect Only Mode
 
-When enabled, host agent will skip rogue process termination.
+When enabled, host agent will skip [rogue process termination](https://github.com/jymcheong/OpenEDR/wiki/1.-Concepts-&-Operations#type-1---foreign-compiled-files).
 
 Prefix the client-side [installation Powershell command](https://github.com/jymcheong/OpenEDR/wiki/0.-Installation) with `$detectOnly=1`:
 
