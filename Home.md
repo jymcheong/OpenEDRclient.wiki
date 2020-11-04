@@ -12,6 +12,9 @@ https://github.com/jymcheong/OpenEDR/wiki/6.-FAQ#where-are-the-host-agents-sourc
 * For additional mode(s), prefix like this `$detectOnly=1; Get-Content -Raw install.ps1 | iex`
 
 ### Detect Only Mode
+
+When enabled, host agent will skip rogue process termination.
+
 Prefix the client-side [installation Powershell command](https://github.com/jymcheong/OpenEDR/wiki/0.-Installation) with `$detectOnly=1`:
 
 ```
