@@ -11,6 +11,15 @@ https://github.com/jymcheong/OpenEDR/wiki/6.-FAQ#where-are-the-host-agents-sourc
 * Run `Get-Content -Raw install.ps1 | iex`
 * For additional mode(s), prefix like this `$detectOnly=1; Get-Content -Raw install.ps1 | iex`
 
+### Stand-Alone Mode
+Offers protection but without the need to run backend to collect, monitor & respond. See https://github.com/jymcheong/OpenEDRclient/issues/12. 
+
+For offline installation: `$standAlone=1; Get-Content -Raw install.ps1 | iex`
+
+otherwise:
+
+`$standAlone=1; Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/jymcheong/openedrClient/master/install.ps1'))
+
 ### Detect Only Mode
 
 When enabled, host agent will skip [rogue process termination](https://github.com/jymcheong/OpenEDR/wiki/1.-Concepts-&-Operations#type-1---foreign-compiled-files).
