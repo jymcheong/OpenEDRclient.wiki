@@ -12,7 +12,7 @@ https://github.com/jymcheong/OpenEDR/wiki/6.-FAQ#where-are-the-host-agents-sourc
 * For additional mode(s), prefix like this `$detectOnly=1; Get-Content -Raw install.ps1 | iex`
 
 ### Stand-Alone Mode
-Offers protection but without the need to run backend to collect, monitor & respond. See https://github.com/jymcheong/OpenEDRclient/issues/12. 
+Offers protection but without the need to run backend, therefore no centralized event collection, monitoring & response. See https://github.com/jymcheong/OpenEDRclient/issues/12. 
 
 For offline installation: `$standAlone=1; Get-Content -Raw install.ps1 | iex`
 
