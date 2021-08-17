@@ -10,6 +10,10 @@ https://github.com/jymcheong/OpenEDR/wiki/6.-FAQ#where-are-the-host-agents-sourc
 * Make sure install.ps1 & installer.zip are in the same folder
 * Run `Get-Content -Raw install.ps1 | iex`
 * For additional mode(s), prefix like this `$detectOnly=1; Get-Content -Raw install.ps1 | iex`
+* Multiple modes: `$detectOnly=1; $capturePEfiles; Get-Content -Raw install.ps1 | iex`
+
+## Capture PE files
+PE file-based (aka Type-1) Code-Execution is by default denied unless $detectOnly = 1 is used during installation. This mode will turn on submission of denied PE files to backend for further analysis (currently using Intezer if you have API key defined)
 
 ### Stand-Alone Mode
 Offers protection but without the need to run backend, therefore no centralized event collection, monitoring & response. See https://github.com/jymcheong/OpenEDRclient/issues/12. 
