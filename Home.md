@@ -8,6 +8,7 @@ https://github.com/jymcheong/OpenEDR/wiki/6.-FAQ#where-are-the-host-agents-sourc
 
 ### Offline Installation
 * Make sure install.ps1 & installer.zip are in the same folder
+* Use UAC elevated Powershell session
 * Run `Get-Content -Raw install.ps1 | iex`
 * For additional mode(s), prefix like this `$detectOnly=1; Get-Content -Raw install.ps1 | iex`
 * Multiple modes: `$detectOnly=1; $capturePEfiles; Get-Content -Raw install.ps1 | iex`
